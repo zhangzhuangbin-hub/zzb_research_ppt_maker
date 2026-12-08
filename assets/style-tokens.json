@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "default_theme": "user-approved-blue",
   "palette": {
     "title": "#071B50",
@@ -19,27 +19,31 @@
     "#086CA8",
     "#123F75"
   ],
-  "density": {
-    "scope": "Ordinary research-content slides, measured below the heading within the content boundary.",
-    "planned_region_coverage_percent": [
-      90,
-      95
+  "academic_defense_blue": {
+    "evidence": "User-provided X0125 key-R&D defense template (assets/reference-cases/x0125-defense/), approved 2026-12-08 as suitable for academic paper-report style. Use for paper-review / defense decks with B2 full-width header.",
+    "title_band": "#0F3685",
+    "title_band_light_chip": "#1E4FA8",
+    "key_sentence_band": "#F7ECEB",
+    "emphasis_red": "#A83837",
+    "conclusion_band": "#E9F2FA",
+    "label_fill": "#EDF4FB",
+    "divider": "#DDE7F0",
+    "secondary_text": "#516278",
+    "accent_light_blue": "#7DBBFF",
+    "accent_pale_blue": "#B5D9FF",
+    "rule": "Do not mix with user-approved-blue palette on the same slide; pick one palette per deck."
+  },
+  "fonts": {
+    "rule": "Common fonts only; target machines must render without substitution or tofu.",
+    "chinese": "Microsoft YaHei",
+    "latin_and_digits": "Arial",
+    "formula_plain_text": "Times New Roman",
+    "forbidden": [
+      "Aptos",
+      "Aptos Display",
+      "Aptos Narrow"
     ],
-    "unassigned_space_percent": [
-      5,
-      10
-    ],
-    "outer_margin_width_percent": [
-      2.5,
-      3.3
-    ],
-    "major_gutter_width_percent": [
-      0.6,
-      1.2
-    ],
-    "review_empty_rectangle_min_width_percent": 16,
-    "review_empty_rectangle_min_height_percent": 18,
-    "measurement": "Layout envelope with evidence, explanation, relationships and semantic panels; not pixel ink coverage or background-rectangle area."
+    "note": "Native OMML equations keep Cambria Math per equations.md. Plain-text formula snippets inside text boxes use Times New Roman. Session evidence: Aptos caused garbled rendering on the user's machine (2026-12-08)."
   },
   "type_pt_16_9": {
     "title": [
@@ -74,6 +78,42 @@
       18,
       24
     ]
+  },
+  "type_scale_16pt_session": {
+    "evidence": "Validated on a 15-page paper-review deck (2026-12-08) after user rejected 11-13pt drafts as empty and unreadable.",
+    "banner_title": 25,
+    "panel_title": 19,
+    "body_bullets": 16,
+    "row_text_and_stepper": 15,
+    "column_lists": 14,
+    "key_sentence_and_ribbon": 15.5,
+    "card_title": 15.5,
+    "caption": 12,
+    "table": 12.5,
+    "footer": 9,
+    "minimum_body": 14
+  },
+  "density": {
+    "scope": "Ordinary research-content slides, measured below the heading within the content boundary.",
+    "planned_region_coverage_percent": [
+      90,
+      95
+    ],
+    "unassigned_space_percent": [
+      5,
+      10
+    ],
+    "outer_margin_width_percent": [
+      2.5,
+      3.3
+    ],
+    "major_gutter_width_percent": [
+      0.6,
+      1.2
+    ],
+    "review_empty_rectangle_min_width_percent": 16,
+    "review_empty_rectangle_min_height_percent": 18,
+    "measurement": "Layout envelope with evidence, explanation, relationships and semantic panels; not pixel ink coverage or background-rectangle area."
   },
   "equation": {
     "object": "Native Office equation, OMML in DrawingML math container",

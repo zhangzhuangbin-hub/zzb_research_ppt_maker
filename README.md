@@ -23,6 +23,8 @@
 - 在现有汇报中追加或修改指定页面，保留原生文本、图形、箭头和表格的编辑能力。
 - 对实际PPTX检查字号、图片包络占比、越界、分散文字、透明渐变、阴影和表格对齐线索。
 
+**2026-12 会话新增**：学术答辩深蓝 `#0F3685`（X0125模板认可）；常见字体硬规则；16pt 字号档；[文案配额法](references/copywriting-quotas.md)（行宽配额治"空荡荡"）；[论文配图流程](references/paper-figure-workflow.md)（arXiv 原图与实测表格）；`scripts/audit_layout.py` 版式级自动审计（溢出/填充不足/遮挡/互叠/题签适配/密度包络）。
+
 技能提供设计与制作规则。实际生成、编辑和渲染PPT需要当前 Codex 环境具备相应演示文稿工具，图片生成需具备可用的生图工具。
 
 ## 安装与部署
@@ -120,12 +122,14 @@ python scripts/audit_pptx.py "/path/to/report.pptx" --slides 2 3
 | --- | --- |
 | [SKILL.md](SKILL.md) | 技能入口、工作流与核心约定 |
 | [完整提示词库](references/prompt-library.md) | 跨会话调用、完整创作、提示词先行及各类页面提示词 |
-| [视觉系统](references/visual-system.md) | 字体、字号、蓝白与紫白配色、透明度、网格与图文比例 |
-| [组件规范](references/components.md) | 标题、题签、渐变箭头、虚线框、对话框、阴影、标识与表格 |
+| [视觉系统](references/visual-system.md) | 字体、字号、蓝白与紫白配色、透明度、网格与图文比例（含学术答辩蓝与16pt档） |
+| [文案配额法](references/copywriting-quotas.md) | 行宽配额换算、写作规则、填充不足判据（2026-12 新增） |
+| [论文配图流程](references/paper-figure-workflow.md) | arXiv 原图提取、大图裁剪、表格实测值、嵌入规范（2026-12 新增） |
+| [组件规范](references/components.md) | 标题、题签、渐变箭头、虚线框、对话框、阴影、标识与表格（含 C12–C16 会话组件） |
 | [版式库](references/layout-patterns.md) | 按论证关系选择主体结构 |
 | [33图索引](references/reference-catalog.md) | 每张样例的优秀区域与布局观察 |
 | [制作约定](references/production.md) | 现有文件编辑、原生对象、图源与兼容处理 |
-| [质量检查](references/qa.md) | 交付前逐项核对与修正 |
+| [质量检查](references/qa.md) | 交付前逐项核对与修正（含 audit_layout 自动闭环） |
 
 建议先查看最相关的2—3张优秀页面，再阅读对应规范。字号、色值、透明度、阴影和面积比例均为可调整的制作起点。
 
